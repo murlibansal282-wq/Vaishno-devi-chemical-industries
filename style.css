@@ -405,3 +405,126 @@ footer.copyright{
 .whatsapp-btn:hover {
     background: #128C7E;
 }
+.hero {
+    min-height: 450px;
+    padding:80px 25px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg,#071b33,#075985);
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px );
+    font-weight:800px;
+    max-weight:850px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p{
+    font-size:19px;
+    max-width:650px;
+    line-height:1.7;
+    color:#e2e8f0;
+    margin-bottom:30px;
+}
+.hero a,
+.hero button{
+    display:inline-block;
+    background:#071b33;
+    padding: 14px,30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight:bold;
+    text-decoration:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+.hero a:hover,
+.hero button:hover{
+    background:white
+    transform: translateY(-3px);
+}
+.catalogue-btn{
+    display:inline-block;
+    background: #0b3d66;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 20px 0;
+    transition: 0.3s;
+
+}
+.catalogue-btn:hover{
+    background: #087f8c;
+    transform: translateY(-3px);
+}
+#Contact{
+    background: #f1f5f9;
+    padding: 60px 8%;
+    text-align: center;
+
+}
+#Contact h2{
+    color:#0b3d66;
+    font-size:32px;
+    margin-bottom: 15px;
+
+}
+#Contact p{
+    color:#444;
+    line-height: 1.8;
+    font-size: 17px;
+}
+#Contact a{
+    color:#087f8c;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+.enquiry-form{
+    max-width: 600px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.enquiry-form input,
+.enquiry-form textarea{
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+.enquiry-form textarea{
+    resize: vertical;
+    min-height: 100px;
+}
+.enquiry-form button{
+    background: #12345a;
+    color: white;
+    padding: 14px ;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.
+enquiry-form button:hover{
+    background: #0879b9;
+    
+}

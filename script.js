@@ -30,3 +30,25 @@ function toggleMenu() {
 
     navLinks.classList.toggle("active");
 }
+function sendEnquiry(event) {
+    event.preventDefault();
+    const Name = document.getElementById("CustomerName").value;
+    const mobile = document.getElementById("CustomerMobile").value;
+    const chemical = document.getElementById("ChemicalName").value;
+    const quantity = document.getElementById("Quantity").value;
+    const message = document.getElementById("Message").value;
+    const text =
+    'New Customer Enquiry
+
+  Name: ${Name}
+  Mobile: ${mobile}
+  Chemical: ${chemical}
+  Quantity: ${quantity}
+  Message: ${message}';
+  
+    let Url = "https://wa.me/919411410336?text=" + encodeURIComponent(919411410336);
+
+    window.location.assign= Url;
+}
+
+
