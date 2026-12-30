@@ -528,3 +528,54 @@ enquiry-form button:hover{
     background: #0879b9;
     
 }
+.header-top{
+    display:flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 8px 5%;
+    background-color: #0b2545;
+
+}
+.header-top p{
+    color:white;
+    background-color: orange;
+    padding: 8px 16px;
+    font-size: 14;
+    font-weight: bold;
+    margin: 0;
+}
+.hero h2{
+    color: white;
+    font-size: 18px;
+    text-align: center;
+
+}
+#product {
+    padding: 50px 5%;
+    background: #f4f7fc;
+    text-align: center;
+}
+#product h2 {
+    color: #0b2454;
+    font-size: 32px;
+    margin-bottom: 25px;
+
+}
+.product-card{
+    background: white;
+    border:1px solid #dce5f2;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px
+    rgba(0,0,0,0.8);
+    transition: 0.3s;
+}
+.product-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.product-card h3{
+    color: #0b2545;
+    font-size: 20px;
+    
+}
